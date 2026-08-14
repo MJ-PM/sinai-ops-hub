@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f0ebec;
+  --foreground: #2c2c2c;
+
+  /* Sinai Healthcare brand palette */
+  --brand: #6a93c3;
+  --brand-600: #5a82b4;
+  --brand-700: #4a6f9c;
+  --brand-soft: #678fbe;
+  --brand-light: #e8eef5;
+  --slate-brand: #555e6e;
+  --ink: #2c2c2c;
+  --heading: #45454d;
+  --rose-brand: #ab828b;
+  --rose-light: #f3ecee;
+  --cream: #f3eff0;
+
+  /* Surfaces */
+  --surface: #ffffff;
+
+  /* Status */
+  --ok: #2f7d4f;
+  --ok-bg: #e5f2ea;
+  --warn: #b07a1e;
+  --warn-bg: #faf0da;
+  --bad: #b33a3a;
+  --bad-bg: #f9e6e6;
+}
+
+.dark {
+  --background: #14171c;
+  --foreground: #e8eaee;
+
+  --brand-700: #a9c2e3;
+  --brand-light: rgba(106, 147, 195, 0.16);
+  --slate-brand: #b6bec9;
+  --ink: #e8eaee;
+  --heading: #f0f2f5;
+  --rose-light: rgba(171, 130, 139, 0.16);
+  --cream: #1e232a;
+
+  --surface: #1c2128;
+
+  --ok: #7ec99a;
+  --ok-bg: rgba(63, 148, 90, 0.2);
+  --warn: #e0b25a;
+  --warn-bg: rgba(190, 132, 38, 0.2);
+  --bad: #ef8a8a;
+  --bad-bg: rgba(190, 70, 70, 0.2);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-brand: #6a93c3;
+  --color-brand-600: #5a82b4;
+  --color-brand-700: var(--brand-700);
+  --color-brand-soft: #678fbe;
+  --color-brand-light: var(--brand-light);
+  --color-slate-brand: var(--slate-brand);
+  --color-ink: var(--ink);
+  --color-heading: var(--heading);
+  --color-rose-brand: var(--rose-brand);
+  --color-rose-light: var(--rose-light);
+  --color-cream: var(--cream);
+
+  --color-surface: var(--surface);
+
+  --color-ok: var(--ok);
+  --color-ok-bg: var(--ok-bg);
+  --color-warn: var(--warn);
+  --color-warn-bg: var(--warn-bg);
+  --color-bad: var(--bad);
+  --color-bad-bg: var(--bad-bg);
+
+  --font-sans: var(--font-open-sans);
+  --font-heading: var(--font-baloo);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), var(--font-sans), sans-serif;
+}
