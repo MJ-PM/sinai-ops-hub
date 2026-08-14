@@ -44,8 +44,13 @@ npm start
 
 ## Deploy
 
-Push to GitHub → import into Vercel. No environment variables required for the
-demo mode. Works on Vercel's default (Turbopack) pipeline.
+- **Live demo:** https://sinai-ops-hub.vercel.app
+- **Source:** https://github.com/MJ-PM/sinai-ops-hub
+- No environment variables required for the demo mode. Works on Vercel's
+  default (Turbopack) pipeline.
+
+Push to GitHub → import into Vercel, or deploy directly from the CLI
+(`vercel --prod --yes`).
 
 ## Notes
 
